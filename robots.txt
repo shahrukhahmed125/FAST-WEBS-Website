@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /send.php
+Disallow: /thank-you.html
+Allow: /
+
+Sitemap: https://fastwebs.us/sitemap.xml
