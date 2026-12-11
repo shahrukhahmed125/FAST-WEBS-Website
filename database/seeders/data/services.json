@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "website",
+    "name": "Luxury Website",
+    "icon": "i-diamond",
+    "price": 50,
+    "price_prefix": null,
+    "period": "month",
+    "index_note": "Design, backend, hosting and care",
+    "tagline": "A custom website, designed, built, hosted and maintained for you. Live in 48 hours.",
+    "summary": "A custom website, designed, built, hosted and maintained for you. Live in 48 hours.",
+    "highlights": [
+      "Custom-made ultra-luxury design",
+      "Complete custom backend",
+      "Free WhatsApp API integration",
+      "Free hosting, SEO content and maintenance"
+    ],
+    "detail_title": "Luxury Website: everything included",
+    "detail_lead": "A business website that’s designed, built, written and run by our team, live 48 hours after your brief.",
+    "button_label": "Get the Luxury Website",
+    "inquiry_key": "pricing",
+    "is_featured": true,
+    "is_active": true,
+    "sort_order": 1
+  },
+  {
+    "slug": "social-media",
+    "name": "Social Media Management – SMM",
+    "icon": "i-grid",
+    "price": 50,
+    "price_prefix": null,
+    "period": "month",
+    "index_note": "12 posts, 3 reels and a monthly strategy",
+    "tagline": "Social media marketing, created and posted for you every month.",
+    "summary": "12 posts and 3 reels a month, carousel posts, a monthly marketing strategy and organic reach growth.",
+    "highlights": [
+      "12 posts a month",
+      "3 reels a month",
+      "Carousel posts",
+      "Monthly strategy and organic reach"
+    ],
+    "detail_title": "Social Media Management – SMM",
+    "detail_lead": "Social media marketing done for you. A steady stream of on-brand posts, reels and carousels, planned around your goals and posted every month.",
+    "button_label": "Get Social Media Management",
+    "inquiry_key": "social",
+    "is_featured": false,
+    "is_active": true,
+    "sort_order": 2
+  },
+  {
+    "slug": "seo",
+    "name": "Search Engine Optimization – SEO",
+    "icon": "i-search",
+    "price": 50,
+    "price_prefix": null,
+    "period": "month",
+    "index_note": "Keyword research, meta tags and reports",
+    "tagline": "Monthly search engine optimization that helps customers find you on Google.",
+    "summary": "Keyword research, meta tags, on-page and technical SEO, local SEO and a monthly ranking report.",
+    "highlights": [
+      "Keyword research",
+      "Meta tags on every page",
+      "Technical and local SEO",
+      "Monthly ranking report"
+    ],
+    "detail_title": "Search Engine Optimization – SEO",
+    "detail_lead": "Search engine optimization that helps the right customers find you on Google. Research, fixes, local SEO and a clear report every month.",
+    "button_label": "Get Search Engine Optimization",
+    "inquiry_key": "seo",
+    "is_featured": false,
+    "is_active": true,
+    "sort_order": 3
+  },
+  {
+    "slug": "security",
+    "name": "Cybersecurity",
+    "icon": "i-shield",
+    "price": 50,
+    "price_prefix": null,
+    "period": "month",
+    "index_note": "Firewall, malware scans and backups",
+    "tagline": "Cybersecurity for your site: protected, monitored and backed up.",
+    "summary": "Firewall, malware scanning, off-site backups, uptime monitoring, DDoS protection and a monthly report.",
+    "highlights": [
+      "Website firewall",
+      "Malware scanning",
+      "Off-site backups and uptime monitoring",
+      "Monthly security report"
+    ],
+    "detail_title": "Cybersecurity",
+    "detail_lead": "Cybersecurity for your site. Active protection for your website, your customers’ data and your reputation, monitored continuously and reported monthly.",
+    "button_label": "Get Cybersecurity",
+    "inquiry_key": "security",
+    "is_featured": false,
+    "is_active": true,
+    "sort_order": 4
+  },
+  {
+    "slug": "mobile-app",
+    "name": "Mobile Application Development",
+    "icon": "i-mobile",
+    "price": 500,
+    "price_prefix": "from",
+    "period": "month",
+    "index_note": "iPhone and Android, built and looked after",
+    "tagline": "A custom app for iPhone and Android, built and looked after for you. Your monthly price is quoted before we start.",
+    "summary": "A custom iPhone and Android app with backend, push notifications and App Store and Google Play publishing.",
+    "highlights": [
+      "Custom app design",
+      "Backend and admin panel",
+      "Push notifications",
+      "App Store and Google Play publishing"
+    ],
+    "detail_title": "Mobile Application Development",
+    "detail_lead": "A custom mobile app for your business, designed, built and looked after every month by the team behind our websites. Bookings, orders, loyalty or a members’ area, right in your customers’ pockets.",
+    "button_label": "Plan your app",
+    "inquiry_key": "app",
+    "is_featured": false,
+    "is_active": true,
+    "sort_order": 5
+  }
+]

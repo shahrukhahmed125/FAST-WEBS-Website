@@ -1,0 +1,317 @@
+[
+  {
+    "page": "home",
+    "anchor": "faq-48-hours",
+    "question": "How can you build a website in 48 hours?",
+    "answer": "<p>We work from a structured website brief, with designers and developers working in parallel. Once your brief arrives, your custom site is designed, built, tested and published within 48 hours.</p>",
+    "sort_order": 1
+  },
+  {
+    "page": "home",
+    "anchor": "faq-clock",
+    "question": "When does the 48-hour clock start?",
+    "answer": "<p>The clock starts the moment you submit our website brief form. Before that, you get a free consultation call to talk through your business, your goals and what your website needs.</p>",
+    "sort_order": 2
+  },
+  {
+    "page": "home",
+    "anchor": "faq-included",
+    "question": "What does $50 a month include?",
+    "answer": "<p>A custom-made ultra-luxury website, a complete custom backend, free WhatsApp API integration, free hosting, free SEO-optimized website content and free maintenance. Pages and revisions are unlimited, and edits are usually done within 24 to 48 working hours.</p>",
+    "sort_order": 3
+  },
+  {
+    "page": "home",
+    "anchor": "faq-other-services",
+    "question": "What other services do you offer?",
+    "answer": "<p>Each one is sold separately: Social Media Management (12 posts and 3 reels a month), Search Engine Optimization and Cybersecurity for $50 a month each, and custom mobile apps from $500 a&nbsp;month. <a href=\"/services\">See all services</a>.</p>",
+    "sort_order": 4
+  },
+  {
+    "page": "home",
+    "anchor": "faq-whatsapp-api",
+    "question": "Does the WhatsApp API integration cost extra?",
+    "answer": "<p>No. It&rsquo;s free with every website plan. Meta, which runs WhatsApp, may charge its own fees for some business messages sent through the API.</p>",
+    "sort_order": 5
+  },
+  {
+    "page": "home",
+    "anchor": "faq-contract",
+    "question": "Is there a setup fee or a contract?",
+    "answer": "<p>No. There&rsquo;s no setup fee, no binding contract and no minimum term. You pay $50 a month and can cancel anytime.</p>",
+    "sort_order": 6
+  },
+  {
+    "page": "home",
+    "anchor": "faq-ownership",
+    "question": "Do I own my website?",
+    "answer": "<p>Yes. Your website is 100% yours and registered in your name. After 6 months, you can request your full website files at any time, whether or not you keep your subscription.</p>",
+    "sort_order": 7
+  },
+  {
+    "page": "home",
+    "anchor": "faq-domain",
+    "question": "Do I need my own domain name?",
+    "answer": "<p>Bring your own domain if you already have one. If you don&rsquo;t, we can buy a domain for you and manage it on your behalf.</p>",
+    "sort_order": 8
+  },
+  {
+    "page": "home",
+    "anchor": "faq-store",
+    "question": "Can you build an online store?",
+    "answer": "<p>Yes. An online store costs the same $50 a month for up to 20 products. For stores with more than 20 products, pricing depends on the number of units you sell each month.</p>",
+    "sort_order": 9
+  },
+  {
+    "page": "home",
+    "anchor": "faq-edits",
+    "question": "How do I request changes after launch?",
+    "answer": "<p>Send us a message on WhatsApp or email <a href=\"mailto:info@fastwebs.us\">info@fastwebs.us</a>. Edits are usually done within 24&nbsp;to&nbsp;48 working hours, and revisions are unlimited.</p>",
+    "sort_order": 10
+  },
+  {
+    "page": "home",
+    "anchor": "faq-template",
+    "question": "Is my website built on a template?",
+    "answer": "<p>No. Every FAST WEBS website is a 100% unique design built from scratch around your brand. We don&rsquo;t use themes or templates.</p>",
+    "sort_order": 11
+  },
+  {
+    "page": "home",
+    "anchor": "faq-vs-builders",
+    "question": "How are you different from Wix or Shopify?",
+    "answer": "<p>Wix, Shopify, Squarespace and Webflow sell software and leave the design, the build and the upkeep to you. FAST WEBS gives you a team that designs, builds, hosts and maintains your website for one flat fee. <a href=\"/compare\">See the full comparison</a>.</p>",
+    "sort_order": 12
+  },
+  {
+    "page": "home",
+    "anchor": "faq-countries",
+    "question": "Which countries do you work with?",
+    "answer": "<p>We work with businesses worldwide, mostly in the United States, the United Kingdom, Canada, Australia, Ireland, Saudi Arabia and the United Arab Emirates.</p>",
+    "sort_order": 13
+  },
+  {
+    "page": "home",
+    "anchor": "faq-start",
+    "question": "How do I get started?",
+    "answer": "<p>Book your free consultation call with the short form on this site. After the call, you fill in our <a href=\"/start\">website brief form</a>, and your <span class=\"nw\">48-hour</span> build starts the moment it arrives.</p>",
+    "sort_order": 14
+  },
+  {
+    "page": "services",
+    "anchor": "faq-separate",
+    "question": "Can I buy one service on its own?",
+    "answer": "<p>Yes. Every service is sold separately. Choose the Luxury Website, Social Media Management, Search Engine Optimization or Cybersecurity for $50 a month each, or a mobile app from $500 a&nbsp;month.</p>",
+    "sort_order": 1
+  },
+  {
+    "page": "services",
+    "anchor": "faq-own-website",
+    "question": "Do I need a FAST WEBS website to use Social Media Management or Search Engine Optimization?",
+    "answer": "<p>No. Social Media Management, Search Engine Optimization and Cybersecurity are separate services, so you can choose them whether or not we built your website.</p>",
+    "sort_order": 2
+  },
+  {
+    "page": "services",
+    "anchor": "faq-monthly-contract",
+    "question": "Are the monthly services month to month?",
+    "answer": "<p>Yes. The Luxury Website, Social Media Management, Search Engine Optimization and Cybersecurity have no setup fee and no binding contract, so you can stop any of them at any time.</p>",
+    "sort_order": 3
+  },
+  {
+    "page": "services",
+    "anchor": "faq-app-cost",
+    "question": "How much does a mobile app cost?",
+    "answer": "<p>Apps start from $500 a month. The final monthly price depends on the features your app needs, and you get it before any work starts.</p>",
+    "sort_order": 4
+  },
+  {
+    "page": "services",
+    "anchor": "faq-store-fees",
+    "question": "Who pays the App Store and Google Play fees?",
+    "answer": "<p>You do, directly, so the developer accounts are in your name. Apple charges $99 a year for its Developer Program, and Google charges a one-time $25 registration fee for Google Play.</p>",
+    "sort_order": 5
+  },
+  {
+    "page": "services",
+    "anchor": "faq-ads",
+    "question": "Is paid advertising included in Social Media Management?",
+    "answer": "<p>No. Social Media Management grows your reach organically with 12 posts and 3 reels a month. Ad spend and paid campaigns aren&rsquo;t included.</p>",
+    "sort_order": 6
+  },
+  {
+    "page": "services",
+    "anchor": "faq-platforms",
+    "question": "Which platforms do you post on?",
+    "answer": "<p>Instagram and Facebook as standard. If your customers are somewhere else, tell us on your free call.</p>",
+    "sort_order": 7
+  },
+  {
+    "page": "services",
+    "anchor": "faq-logins",
+    "question": "Do you need my social media passwords?",
+    "answer": "<p>No. We set up access safely on your free call, for example by adding our team as a partner in Meta Business Suite, so you never share your password.</p>",
+    "sort_order": 8
+  },
+  {
+    "page": "services",
+    "anchor": "faq-guarantee",
+    "question": "Can you guarantee first place on Google?",
+    "answer": "<p>No one honestly can, because rankings depend on Google and on your competitors. We do the work properly every month and show you the results in your report.</p>",
+    "sort_order": 9
+  },
+  {
+    "page": "services",
+    "anchor": "faq-whatsapp-api",
+    "question": "Does the WhatsApp API integration cost extra?",
+    "answer": "<p>The integration is free with the Luxury Website. Meta, which runs WhatsApp, may charge its own fees for some business messages sent through the API.</p>",
+    "sort_order": 10
+  },
+  {
+    "page": "pricing",
+    "anchor": "faq-hidden-fees",
+    "question": "Are there any hidden fees?",
+    "answer": "<p>No. There&rsquo;s no setup fee, and the $50 monthly plan covers design, build, hosting, maintenance and edits. The one thing you provide is your domain name, and we can buy and manage one for you.</p>",
+    "sort_order": 1
+  },
+  {
+    "page": "pricing",
+    "anchor": "faq-currency",
+    "question": "What currency do you charge in?",
+    "answer": "<p>Our prices are in US dollars. The plan is $50 a month for clients in every country, from the United States and the United Kingdom to Australia, Saudi Arabia and the United Arab Emirates.</p>",
+    "sort_order": 2
+  },
+  {
+    "page": "pricing",
+    "anchor": "faq-billing",
+    "question": "How does billing work?",
+    "answer": "<p>It&rsquo;s one flat fee of $50 a month, with no setup fee and no contract. We&rsquo;ll walk you through the payment options on your free consultation call.</p>",
+    "sort_order": 3
+  },
+  {
+    "page": "pricing",
+    "anchor": "faq-cancel",
+    "question": "Can I cancel anytime?",
+    "answer": "<p>Yes. There&rsquo;s no binding contract and no minimum term, so you can cancel your plan whenever you like.</p>",
+    "sort_order": 4
+  },
+  {
+    "page": "pricing",
+    "anchor": "faq-after-cancel",
+    "question": "What happens to my website if I cancel?",
+    "answer": "<p>Your website is 100% yours and registered in your name. After 6 months, you can request your full website files at any time, whether or not you keep your subscription.</p>",
+    "sort_order": 5
+  },
+  {
+    "page": "pricing",
+    "anchor": "faq-store-price",
+    "question": "How much does an online store cost?",
+    "answer": "<p>The same $50 a month for up to 20 products. For stores with more than 20 products, the price depends on the number of units you sell each month.</p>",
+    "sort_order": 6
+  },
+  {
+    "page": "pricing",
+    "anchor": "faq-limits",
+    "question": "Are there limits on pages or revisions?",
+    "answer": "<p>No. Pages and revisions are unlimited. Edits after launch are usually done within 24 to 48 working hours.</p>",
+    "sort_order": 7
+  },
+  {
+    "page": "pricing",
+    "anchor": "faq-other-services",
+    "question": "What do your other services cost?",
+    "answer": "<p>Each service is sold separately. Social Media Management, Search Engine Optimization and Cybersecurity are $50 a month each, and custom mobile apps start from $500 a&nbsp;month. <a href=\"/services\">See all services</a>.</p>",
+    "sort_order": 8
+  },
+  {
+    "page": "pricing",
+    "anchor": "faq-annual",
+    "question": "Do you offer an annual plan?",
+    "answer": "<p>No. There&rsquo;s one plan at $50 a month, with no annual commitment and no setup fee.</p>",
+    "sort_order": 9
+  },
+  {
+    "page": "compare",
+    "anchor": "faq-cheaper-than-wix",
+    "question": "Is FAST WEBS cheaper than Wix?",
+    "answer": "<p>A Wix plan alone can cost less than $50 a month, but you design, build and maintain the website yourself. FAST WEBS includes the custom design, the build, hosting, maintenance and every edit for $50 a month.</p>",
+    "sort_order": 1
+  },
+  {
+    "page": "compare",
+    "anchor": "faq-switch",
+    "question": "Can I switch from Shopify or Wix to FAST WEBS?",
+    "answer": "<p>Yes. Tell us about your current website on a free consultation call, and we design and build your new site from scratch, live within 48 hours of your brief.</p>",
+    "sort_order": 2
+  },
+  {
+    "page": "compare",
+    "anchor": "faq-skills",
+    "question": "Do I need technical skills?",
+    "answer": "<p>No. We design, build, host and maintain your website. To change anything, send a message on WhatsApp or by email and our team makes the edit.</p>",
+    "sort_order": 3
+  },
+  {
+    "page": "compare",
+    "anchor": "faq-why-50",
+    "question": "Why does it cost only $50 a month?",
+    "answer": "<p>We run a dedicated production studio and a structured <span class=\"nw\">48-hour</span> build process, which keeps our costs low. We pass the savings on as one flat monthly fee with no setup fee.</p>",
+    "sort_order": 4
+  },
+  {
+    "page": "how-it-works",
+    "anchor": "faq-clock",
+    "question": "When does the 48-hour clock start?",
+    "answer": "<p>The clock starts the moment you submit our website brief form. Before that, you get a free consultation call to talk through your business and what your website needs.</p>",
+    "sort_order": 1
+  },
+  {
+    "page": "how-it-works",
+    "anchor": "faq-call",
+    "question": "What happens on the free consultation call?",
+    "answer": "<p>We talk through your business, your customers and what your website needs to do, and answer your questions about the $50 monthly plan. The call is free.</p>",
+    "sort_order": 2
+  },
+  {
+    "page": "how-it-works",
+    "anchor": "faq-edit-time",
+    "question": "How long do edits take after launch?",
+    "answer": "<p>Edits are usually done within 24 to 48 working hours. Send your request on WhatsApp or email <a href=\"mailto:info@fastwebs.us\">info@fastwebs.us</a>.</p>",
+    "sort_order": 3
+  },
+  {
+    "page": "how-it-works",
+    "anchor": "faq-new-pages",
+    "question": "Can I add new pages later?",
+    "answer": "<p>Yes. Pages are unlimited, so you can add a page for any new service, location or offer at any time.</p>",
+    "sort_order": 4
+  },
+  {
+    "page": "how-it-works",
+    "anchor": "faq-domain-connect",
+    "question": "Do you connect my domain name?",
+    "answer": "<p>Yes. Bring your own domain and we connect your website to it, or we can buy a domain for you and manage it.</p>",
+    "sort_order": 5
+  },
+  {
+    "page": "contact",
+    "anchor": "faq-call-cost",
+    "question": "Is the consultation call really free?",
+    "answer": "<p>Yes. The consultation call is free. We talk through your business and your website, and answer your questions about the $50 monthly plan.</p>",
+    "sort_order": 1
+  },
+  {
+    "page": "contact",
+    "anchor": "faq-time-zone",
+    "question": "Can we talk in my time zone?",
+    "answer": "<p>Yes. We work with clients in the United States, the United Kingdom, Canada, Australia, Ireland, Saudi Arabia and the United Arab Emirates, and book calls at a time that suits you.</p>",
+    "sort_order": 2
+  },
+  {
+    "page": "contact",
+    "anchor": "faq-what-next",
+    "question": "What happens after the call?",
+    "answer": "<p>You fill in our <a href=\"/start\">website brief form</a>. The <span class=\"nw\">48-hour</span> clock starts the moment your brief reaches us, and your website goes live within 48 hours.</p>",
+    "sort_order": 3
+  }
+]

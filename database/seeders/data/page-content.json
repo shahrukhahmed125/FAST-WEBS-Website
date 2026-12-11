@@ -1,0 +1,239 @@
+{
+  "home": {
+    "offer_features": [
+      {
+        "icon": "i-diamond",
+        "title": "Custom-made ultra-luxury website",
+        "text": "Designed from scratch for your brand, with no templates and no themes. A premium, high-converting site that earns trust at first glance."
+      },
+      {
+        "icon": "i-database",
+        "title": "Complete custom website backend",
+        "text": "Everything behind the scenes, built to fit how you work: forms, bookings, products, orders and the data that runs them."
+      },
+      {
+        "icon": "i-wa",
+        "title": "Free WhatsApp API integration",
+        "text": "Inquiries, bookings and orders from your website land straight in WhatsApp, the app your customers already use."
+      },
+      {
+        "icon": "i-server",
+        "title": "Free hosting, forever",
+        "text": "Your website runs on our hosting at no extra cost, for as long as you’re with us."
+      },
+      {
+        "icon": "i-search",
+        "title": "Free SEO-optimized website content",
+        "text": "We write the words on every page, shaped around what your customers search for, so Google and visitors understand you."
+      },
+      {
+        "icon": "i-wrench",
+        "title": "Free maintenance, forever",
+        "text": "Our team handles updates, fixes and checks, so your site keeps working while you run your business."
+      },
+      {
+        "icon": "i-users",
+        "title": "Professional development team",
+        "text": "Real designers and developers, one WhatsApp message away. No chatbots and no ticket queues."
+      },
+      {
+        "icon": "i-layers",
+        "title": "Unlimited pages and revisions",
+        "text": "Add a page for every service, location or offer, and ask for changes until it feels right. No limits to outgrow."
+      },
+      {
+        "icon": "i-clock",
+        "title": "Edits in 24 to 48 working hours",
+        "text": "Send a change request on WhatsApp or by email. It’s usually live within 24 to 48 working hours."
+      },
+      {
+        "icon": "i-key",
+        "title": "100% ownership in your name",
+        "text": "Your website is registered to you. After 6 months, your files are yours to request, whether you stay or go."
+      }
+    ],
+    "process_steps": [
+      {
+        "label": "Before the clock",
+        "icon": "i-chat",
+        "title": "Talk",
+        "time": "Free consultation call",
+        "text": "Send us a short request. We book a free call at a time that suits your time zone and map out your website together."
+      },
+      {
+        "label": "Hour 0",
+        "icon": "i-file",
+        "title": "Brief",
+        "time": "The clock starts",
+        "text": "Fill in our website brief form. The moment we receive it, your 48-hour clock starts."
+      },
+      {
+        "label": "Day 1",
+        "icon": "i-pen",
+        "title": "Design",
+        "time": "Your look, from scratch",
+        "text": "We shape the layout, colors, type and imagery around your brand. Nothing is copied from a template."
+      },
+      {
+        "label": "Day 1 to 2",
+        "icon": "i-code",
+        "title": "Build",
+        "time": "Every page, coded",
+        "text": "Our developers build every page so it looks sharp and loads fast on phones, tablets and desktops."
+      },
+      {
+        "label": "Hour 48",
+        "icon": "i-rocket",
+        "title": "Launch",
+        "time": "Live on your domain",
+        "text": "We test, polish and publish your website. You get a site you’re proud to share, two days after your brief."
+      },
+      {
+        "label": "Every month after",
+        "icon": "i-refresh",
+        "title": "Grow",
+        "time": "Hosting, care and edits",
+        "text": "Free hosting, free maintenance and unlimited edits continue for one flat $50 a month."
+      }
+    ],
+    "founder_name": "Faraz Wasim Khan",
+    "founder_role": "Founder, FAST WEBS",
+    "founder_quote": "You don’t need another tool to learn. You need a team that builds it properly and stays on call.",
+    "founder_initials": "FWK",
+    "cta_lead": "Start with a free consultation call. No setup fee, no contract, and a website you’ll be proud to share.",
+    "trap_title": "A good website usually costs a lot of money",
+    "trap_accent": "or a lot of your time.",
+    "offer_title": "Everything you need.",
+    "offer_accent": "One flat fee.",
+    "xray_title": "Beautiful on the surface.",
+    "xray_accent": "Built properly underneath.",
+    "math_title": "Builders start cheaper.",
+    "math_accent": "Then every feature costs extra.",
+    "pan_title": "From hello to live in",
+    "pan_accent": "48 hours",
+    "work_title": "No templates. No limits.",
+    "work_accent": "Designed around your business.",
+    "ba_title": "Templates look like templates.",
+    "ba_accent": "Drag to see the difference.",
+    "team_title": "Need a change? Send a message.",
+    "team_accent": "We handle it.",
+    "global_title": "Built for business owners from",
+    "global_accent": "New York to Sydney.",
+    "risk_title": "Zero risk.",
+    "risk_accent": "Zero lock-in.",
+    "store_title": "Selling online?",
+    "store_accent": "Same $50 for up to 20 products.",
+    "addons_title": "More services,",
+    "addons_accent": "each priced on its own",
+    "founder_title": "Meet the mind",
+    "founder_accent": "behind FAST WEBS",
+    "faq_title": "Questions,",
+    "faq_accent": "answered",
+    "cta_title": "Brief us today.",
+    "trap_lead": "Most business owners end up with one of two options. Pay an agency a big fee and wait weeks. Or rent a website builder and design, write, build and fix everything yourself. FAST WEBS is the third option.",
+    "trap_eyebrow": "The problem",
+    "offer_eyebrow": "The offer",
+    "xray_lead": "Move the lens across this concept website to see what our team builds under the design. Or choose a part from the list and the lens will take you there.",
+    "xray_eyebrow": "Under the surface",
+    "math_lead": "Shopify, Wix, Squarespace and Webflow start from $15 to $29 a month. But bookings, a store, a custom design or someone to keep it updated usually mean a higher plan, a paid app or paying for help. With FAST WEBS, all of it is included in $50 a month.",
+    "math_eyebrow": "The math",
+    "pan_eyebrow": "The process",
+    "work_lead": "Restaurants, homes, law firms, online stores. Pick an industry to see the range our team designs from a blank page.",
+    "work_eyebrow": "Concept designs",
+    "ba_eyebrow": "Custom vs template",
+    "team_lead": "No editors, no tutorials, no support tickets. Tell us what you need on WhatsApp or by email, and our team makes the change, usually within 24 to 48 working hours.",
+    "team_eyebrow": "After launch",
+    "global_lead": "Clients in the Americas wake up to progress, because we build while they sleep. Everywhere else, our working day overlaps with yours.",
+    "global_eyebrow": "Worldwide",
+    "risk_eyebrow": "Zero risk",
+    "store_lead": "We design, build and run your online store too. Stores with more than 20 products are priced by the number of units you sell each month.",
+    "store_eyebrow": "Online stores",
+    "addons_lead": "The same team runs social media, SEO and website security for $50 a month each, and builds mobile apps from $500 a month. Pick only what you need.",
+    "addons_eyebrow": "More services",
+    "founder_eyebrow": "The founder",
+    "faq_lead": "Can’t find yours? Ask us here and a real person replies.",
+    "faq_eyebrow": "Questions"
+  },
+  "services": {
+    "lineup_title": "Pick the service you need",
+    "faq_title": "Service questions",
+    "cta_title": "Tell us what you need.",
+    "cta_accent": "We’ll build it.",
+    "lineup_lead": "Every service is sold separately, with its own price. Take one, or as many as you like. No setup fees and no contracts on the monthly services.",
+    "faq_lead": "Not sure which service fits? Tell us about your business and we’ll recommend one on your free call.",
+    "cta_lead": "Book a free consultation call and we’ll recommend the service that fits your business."
+  },
+  "pricing": {
+    "plan_title": "The Luxury Website plan",
+    "facts_title": "Every number, up front",
+    "addons_title": "Our other services,",
+    "addons_accent": "each priced on its own",
+    "stack_title": "One payment replaces a whole stack of bills",
+    "store_title": "Online store pricing, in one slider",
+    "faq_title": "Pricing questions",
+    "cta_title": "Your website,",
+    "facts_lead": "No tiers and no fine print to decode. Here is the whole Luxury Website price list.",
+    "addons_lead": "Every service is sold separately. Choose any one of them, with or without a website from us.",
+    "stack_lead": "Without FAST WEBS, a professional website means paying several people and services separately. With us, it’s one line on your statement.",
+    "store_lead": "Up to 20 products costs the same $50 a month as any FAST WEBS website. Bigger catalog? The price scales with the units you sell each month, and we’ll quote it clearly on your free call.",
+    "faq_lead": "Straight answers about money. Anything else, just ask us.",
+    "cta_lead": "Book a free consultation call. We’ll answer every question about the plan before you spend a cent."
+  },
+  "compare": {
+    "calc_title": "Work out the real cost of your first year",
+    "table_title": "Side by side,",
+    "table_accent": "line by line",
+    "versus_title": "Weighing one of them up?",
+    "faq_title": "Comparison questions",
+    "cta_title": "Skip the builder.",
+    "cta_accent": "Keep the budget.",
+    "calc_lead": "A builder’s monthly fee is only the start. Add the people who design, build and update the site, then compare it with one flat $50 a month.",
+    "table_lead": "The builders are good software. FAST WEBS is a different thing: a team that does the work for you.",
+    "versus_lead": "A fair take on each builder, and where a done-for-you website wins.",
+    "faq_lead": "Still deciding? Talk it through with us on a free call.",
+    "cta_lead": "Get a custom website and a team on call for $50 a month. Start with a free consultation call."
+  },
+  "how-it-works": {
+    "journey_title": "Every step, start to launch",
+    "needs_title": "What we need from you",
+    "after_title": "After launch,",
+    "after_accent": "we stay on call",
+    "own_title": "Your domain. Your website.",
+    "own_accent": "Your call.",
+    "faq_title": "Process questions",
+    "cta_title": "Start the clock",
+    "cta_accent": "today.",
+    "needs_lead": "Have these to hand when you fill in the brief. Missing something? Send what you have and tell us on the call.",
+    "after_lead": "Your $50 plan keeps your site hosted, maintained and up to date. Every change takes three steps, and none of them involve an editor.",
+    "faq_lead": "Want to talk it through? Book a free call.",
+    "cta_lead": "Book your free call, send your brief, and your website goes live 48 hours later."
+  },
+  "about": {
+    "manifesto_title": "Why FAST WEBS exists",
+    "founder_title": "Faraz Wasim Khan, founder",
+    "values_title": "What we hold ourselves to",
+    "studio_title": "A production studio in Pakistan.",
+    "studio_accent": "Clients around the world.",
+    "promises_title": "Numbers we put our name to",
+    "cta_title": "Let’s build",
+    "cta_accent": "yours next.",
+    "founder_lead": "Faraz started FAST WEBS to give small and growing businesses the kind of website that used to need an agency budget. He sets the standard for every project, from the first call to every edit after launch.",
+    "studio_lead": "Our designers and developers work from our own production studio. It’s how we keep quality high and the price at $50 a month, and why clients in the Americas often wake up to finished work.",
+    "cta_lead": "Tell us about your business on a free consultation call. Your website could be live in 48 hours."
+  },
+  "start": {
+    "brief_title": "Website questionnaire",
+    "next_title": "What happens next"
+  },
+  "contact": {
+    "ways_title": "Ways to reach us",
+    "faq_title": "Before you message",
+    "faq_lead": "Ready with your details already? Skip the call and <a class=\"textlink\" href=\"/start\">send your brief</a>.",
+    "form_title": "Send a quick message",
+    "form_lead": "It comes straight to our inbox, and we’ll get back to you by email or phone to book your free call."
+  },
+  "privacy": {},
+  "terms": {},
+  "thank-you": {},
+  "not-found": {}
+}
