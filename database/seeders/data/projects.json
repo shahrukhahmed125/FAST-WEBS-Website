@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Dorset Wellness Group",
+    "industry": "Healthcare staffing",
+    "location": "Bournemouth, UK",
+    "summary": "Healthcare assistant recruitment for care homes, nursing homes and hospitals across Dorset, plus post-operative care at home.",
+    "image": "assets/images/work/dorset-wellness-1600.webp",
+    "image_phone": "assets/images/work/dorset-wellness-phone.webp",
+    "url": null,
+    "is_active": true,
+    "sort_order": 1
+  },
+  {
+    "name": "Right Gear Driving School",
+    "industry": "Driving school",
+    "location": "Uttoxeter, UK",
+    "summary": "Driving lessons with a DVSA-approved instructor, with clear lesson prices and an easy way to get in touch.",
+    "image": "assets/images/work/right-gear-1600.webp",
+    "image_phone": "assets/images/work/right-gear-phone.webp",
+    "url": null,
+    "is_active": true,
+    "sort_order": 2
+  },
+  {
+    "name": "Russell Lewis Property Consultants",
+    "industry": "Commercial property",
+    "location": "United Kingdom",
+    "summary": "Commercial property consultants practicing since 1978, with their listings, recent deals and services in one place.",
+    "image": "assets/images/work/russell-lewis-1600.webp",
+    "image_phone": "assets/images/work/russell-lewis-phone.webp",
+    "url": null,
+    "is_active": true,
+    "sort_order": 3
+  },
+  {
+    "name": "MoveAssist",
+    "industry": "Moving and storage",
+    "location": "Bath, UK",
+    "summary": "Managed collection, storage, delivery and shipping, explained clearly for families, students and businesses.",
+    "image": "assets/images/work/moveassist-1600.webp",
+    "image_phone": "assets/images/work/moveassist-phone.webp",
+    "url": null,
+    "is_active": true,
+    "sort_order": 4
+  },
+  {
+    "name": "Stonemere Life Management",
+    "industry": "Life management",
+    "location": "Bath, UK",
+    "summary": "One named contact who coordinates the practical side of a client’s life, working with care providers, solicitors and health teams.",
+    "image": "assets/images/work/stonemere-1600.webp",
+    "image_phone": "assets/images/work/stonemere-phone.webp",
+    "url": null,
+    "is_active": true,
+    "sort_order": 5
+  }
+]

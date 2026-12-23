@@ -1,0 +1,103 @@
+{
+  "offer_features": [
+    {
+      "icon": "i-diamond",
+      "title": "Custom-made ultra-luxury website",
+      "text": "Designed from scratch for your brand, with no templates and no themes. A premium, high-converting site that earns trust at first glance."
+    },
+    {
+      "icon": "i-database",
+      "title": "Complete custom website backend",
+      "text": "Everything behind the scenes, built to fit how you work: forms, bookings, products, orders and the data that runs them."
+    },
+    {
+      "icon": "i-wa",
+      "title": "Free WhatsApp API integration",
+      "text": "Inquiries, bookings and orders from your website land straight in WhatsApp, the app your customers already use."
+    },
+    {
+      "icon": "i-server",
+      "title": "Free hosting, forever",
+      "text": "Your website runs on our hosting at no extra cost, for as long as you’re with us."
+    },
+    {
+      "icon": "i-search",
+      "title": "Free SEO-optimized website content",
+      "text": "We write the words on every page, shaped around what your customers search for, so Google and visitors understand you."
+    },
+    {
+      "icon": "i-wrench",
+      "title": "Free maintenance, forever",
+      "text": "Our team handles updates, fixes and checks, so your site keeps working while you run your business."
+    },
+    {
+      "icon": "i-users",
+      "title": "Professional development team",
+      "text": "Real designers and developers, one WhatsApp message away. No chatbots and no ticket queues."
+    },
+    {
+      "icon": "i-layers",
+      "title": "Unlimited pages and revisions",
+      "text": "Add a page for every service, location or offer, and ask for changes until it feels right. No limits to outgrow."
+    },
+    {
+      "icon": "i-clock",
+      "title": "Edits in 24 to 48 working hours",
+      "text": "Send a change request on WhatsApp or by email. It’s usually live within 24 to 48 working hours."
+    },
+    {
+      "icon": "i-key",
+      "title": "100% ownership in your name",
+      "text": "Your website is registered to you. After 6 months, your files are yours to request, whether you stay or go."
+    }
+  ],
+  "process_steps": [
+    {
+      "label": "Before the clock",
+      "icon": "i-chat",
+      "title": "Talk",
+      "time": "Free consultation call",
+      "text": "Send us a short request. We book a free call at a time that suits your time zone and map out your website together."
+    },
+    {
+      "label": "Hour 0",
+      "icon": "i-file",
+      "title": "Brief",
+      "time": "The clock starts",
+      "text": "Fill in our website brief form. The moment we receive it, your 48-hour clock starts."
+    },
+    {
+      "label": "Day 1",
+      "icon": "i-pen",
+      "title": "Design",
+      "time": "Your look, from scratch",
+      "text": "We shape the layout, colors, type and imagery around your brand. Nothing is copied from a template."
+    },
+    {
+      "label": "Day 1 to 2",
+      "icon": "i-code",
+      "title": "Build",
+      "time": "Every page, coded",
+      "text": "Our developers build every page so it looks sharp and loads fast on phones, tablets and desktops."
+    },
+    {
+      "label": "Hour 48",
+      "icon": "i-rocket",
+      "title": "Launch",
+      "time": "Live on your domain",
+      "text": "We test, polish and publish your website. You get a site you’re proud to share, two days after your brief."
+    },
+    {
+      "label": "Every month after",
+      "icon": "i-refresh",
+      "title": "Grow",
+      "time": "Hosting, care and edits",
+      "text": "Free hosting, free maintenance and unlimited edits continue for one flat $50 a month."
+    }
+  ],
+  "founder_name": "Faraz Wasim Khan",
+  "founder_role": "Founder, FAST WEBS",
+  "founder_quote": "You don’t need another tool to learn. You need a team that builds it properly and stays on call.",
+  "founder_initials": "FWK",
+  "cta_lead": "Start with a free consultation call. No setup fee, no contract, and a website you’ll be proud to share."
+}

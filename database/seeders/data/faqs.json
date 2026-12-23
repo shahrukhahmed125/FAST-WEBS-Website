@@ -1,0 +1,198 @@
+[
+  {
+    "page": "home",
+    "question": "How can you build a website in 48 hours?",
+    "answer": "<p>Your project manager gets your brief ready before the clock starts, so your developer spends the first 24 hours designing and building. The next 24 go to your preview, testing, connecting your domain and putting it live. We start no more than two new websites a day, so every build gets full attention.</p>",
+    "sort_order": 1,
+    "anchor": null
+  },
+  {
+    "page": "home",
+    "question": "What does the $50 a month cover?",
+    "answer": "<p>Hosting, your SSL certificate, security and software updates, and the changes you ask for: text, photos, prices, new sections and new standard pages. Your first month is included in the $150.</p>",
+    "sort_order": 2,
+    "anchor": null
+  },
+  {
+    "page": "home",
+    "question": "What if I don’t like my website?",
+    "answer": "<p>Tell your project manager what to change before launch. If you’re still not happy before your website goes live, we refund your $150 in full.</p>",
+    "sort_order": 3,
+    "anchor": null
+  },
+  {
+    "page": "home",
+    "question": "Do I own my website?",
+    "answer": "<p>You can buy it outright at any time for $500. You get all the files, your domain, help moving your hosting and one more month of support. The FAST WEBS credit and link stay in your footer.</p>",
+    "sort_order": 4,
+    "anchor": null
+  },
+  {
+    "page": "home",
+    "question": "Is there a contract?",
+    "answer": "<p>No. You pay month to month and can stop whenever you like. If you stop without buying your website, we take it offline at the end of the month you’ve paid for.</p>",
+    "sort_order": 5,
+    "anchor": null
+  },
+  {
+    "page": "home",
+    "question": "Do you build online stores?",
+    "answer": "<p>Not yet. Right now we build websites for service businesses, such as clinics, consultants, trades, agencies and schools. If you mainly sell products online, a store platform like Shopify is built for that.</p>",
+    "sort_order": 6,
+    "anchor": null
+  },
+  {
+    "page": "pricing",
+    "question": "When do I pay the $150?",
+    "answer": "<p>When you’re ready to start. It covers the design, the build and your first month. Your $50 monthly payment starts from your second month.</p>",
+    "sort_order": 1,
+    "anchor": null
+  },
+  {
+    "page": "pricing",
+    "question": "Can I get my $150 back?",
+    "answer": "<p>Yes. If you’re not happy with your website before it goes live, we refund the full $150. Monthly payments of $50 aren’t refundable.</p>",
+    "sort_order": 2,
+    "anchor": null
+  },
+  {
+    "page": "pricing",
+    "question": "What counts as a free change?",
+    "answer": "<p>Changes to your text, photos and prices, new sections on a page, and new standard pages such as an extra service page. Send them to your project manager, and they’re usually done within 24 to 48 working hours.</p>",
+    "sort_order": 3,
+    "anchor": null
+  },
+  {
+    "page": "pricing",
+    "question": "What costs extra?",
+    "answer": "<p>Bigger work, such as a booking system or a full redesign. We quote it in writing before anything starts, so you always know the price first.</p>",
+    "sort_order": 4,
+    "anchor": null
+  },
+  {
+    "page": "pricing",
+    "question": "How do I pay?",
+    "answer": "<p>By Visa or Mastercard debit or credit card, or with Apple Pay.</p>",
+    "sort_order": 5,
+    "anchor": null
+  },
+  {
+    "page": "pricing",
+    "question": "Are there any other fees?",
+    "answer": "<p>If you need a new domain name, we confirm its cost with you before we buy it. Everything else your website needs is in your plan.</p>",
+    "sort_order": 6,
+    "anchor": null
+  },
+  {
+    "page": "services",
+    "question": "Why don’t you show prices for SEO, social media and apps?",
+    "answer": "<p>Because they depend on your goals. SEO for one town is a very different job from SEO for a whole country. Tell us what you need and we’ll send a written quote before any work starts.</p>",
+    "sort_order": 1,
+    "anchor": null
+  },
+  {
+    "page": "services",
+    "question": "Do I need a FAST WEBS website to use your other services?",
+    "answer": "<p>No. Each service is available with or without a FAST WEBS website. They work well together, though, because one team gets to know your whole business.</p>",
+    "sort_order": 2,
+    "anchor": null
+  },
+  {
+    "page": "services",
+    "question": "Which businesses do you build websites for?",
+    "answer": "<p>Service businesses: clinics, consultants, agencies, trades, schools, property firms and more. We don’t build online stores yet.</p>",
+    "sort_order": 3,
+    "anchor": null
+  },
+  {
+    "page": "services",
+    "question": "Who will I work with?",
+    "answer": "<p>Your own project manager, who plans your work and handles every request, and a developer, who builds it. You talk to the same people every time.</p>",
+    "sort_order": 4,
+    "anchor": null
+  },
+  {
+    "page": "how-it-works",
+    "question": "When does my 48-hour clock start?",
+    "answer": "<p>When your completed brief reaches us. Most clients fill it in with us on their first call, so the clock can start the same day.</p>",
+    "sort_order": 1,
+    "anchor": null
+  },
+  {
+    "page": "how-it-works",
+    "question": "What do I need to have ready?",
+    "answer": "<p>Your logo if you have one, any photos you’d like to use, your services and prices, and your domain login. No text? Your project manager writes it from your brief.</p>",
+    "sort_order": 2,
+    "anchor": null
+  },
+  {
+    "page": "how-it-works",
+    "question": "Can I see my website before it goes live?",
+    "answer": "<p>Yes. Your project manager sends you a preview, so you can check it and ask for changes before launch.</p>",
+    "sort_order": 3,
+    "anchor": null
+  },
+  {
+    "page": "how-it-works",
+    "question": "What if I need changes after launch?",
+    "answer": "<p>Message your project manager. Most changes are done within 24 to 48 working hours, at no extra cost.</p>",
+    "sort_order": 4,
+    "anchor": null
+  },
+  {
+    "page": "how-it-works",
+    "question": "Do you need my domain?",
+    "answer": "<p>If you already have one, we connect it for you. If you don’t, we can register one for you and confirm the cost with you before we buy it.</p>",
+    "sort_order": 5,
+    "anchor": null
+  },
+  {
+    "page": "compare",
+    "question": "Why not just use Shopify, Wix or Squarespace?",
+    "answer": "<p>They’re good tools if you have the time to design, write and update your website yourself. FAST WEBS is for owners who would rather hand that work to a team.</p>",
+    "sort_order": 1,
+    "anchor": null
+  },
+  {
+    "page": "compare",
+    "question": "Can I move from a website builder to FAST WEBS?",
+    "answer": "<p>Yes. Add your current website address to your brief. We design your new website from scratch and can reuse your text and photos.</p>",
+    "sort_order": 2,
+    "anchor": null
+  },
+  {
+    "page": "compare",
+    "question": "Will my website look like a template?",
+    "answer": "<p>No. Your developer designs every page from scratch for your business. There are no themes to pick from.</p>",
+    "sort_order": 3,
+    "anchor": null
+  },
+  {
+    "page": "compare",
+    "question": "Who makes changes to my website?",
+    "answer": "<p>Our team does. Message your project manager with what you need, and your developer makes the change.</p>",
+    "sort_order": 4,
+    "anchor": null
+  },
+  {
+    "page": "contact",
+    "question": "What happens on the call?",
+    "answer": "<p>We ask about your business and your customers, and fill in your website brief together. When it’s done, your 48-hour clock starts.</p>",
+    "sort_order": 1,
+    "anchor": null
+  },
+  {
+    "page": "contact",
+    "question": "How will you get back to me?",
+    "answer": "<p>By email, or by phone if you leave your number. We’ll arrange a call at a time that suits you.</p>",
+    "sort_order": 2,
+    "anchor": null
+  },
+  {
+    "page": "contact",
+    "question": "Do you work with businesses outside the US?",
+    "answer": "<p>Yes. We work with businesses in the US, the UK and Europe, and arrange calls around your time zone.</p>",
+    "sort_order": 3,
+    "anchor": null
+  }
+]

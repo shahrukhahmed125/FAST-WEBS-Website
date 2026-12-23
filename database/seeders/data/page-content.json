@@ -1,0 +1,522 @@
+{
+    "home": {
+        "status_text": "Taking on two new builds a day",
+        "watch_caption": "This is your time now. Book a call today and your website could be live by",
+        "launched_title": "Recently launched",
+        "launched_lead": "Five businesses, five websites, each designed from a blank page.",
+        "problem_lines": [
+            "Before anyone calls you,",
+            "they look you up.",
+            "What they find decides",
+            "whether they call."
+        ],
+        "ways_title": "Three ways to get",
+        "ways_accent": "a business website.",
+        "ways_rows": [
+            {
+                "name": "Build it yourself",
+                "time": "Your evenings and weekends",
+                "cost": "A monthly plan, plus apps as you add features",
+                "after": "Every change is yours to make"
+            },
+            {
+                "name": "Hire an agency",
+                "time": "Usually weeks of meetings",
+                "cost": "A large invoice before launch",
+                "after": "Changes are often billed separately"
+            },
+            {
+                "name": "FAST WEBS",
+                "time": "Live 48 hours after your brief",
+                "cost": "$150 to build, then $50 a month",
+                "after": "Message our team and they make the change"
+            }
+        ],
+        "get_title": "What you’re",
+        "get_accent": "actually buying.",
+        "get_items": [
+            {
+                "title": "A website made for your business",
+                "text": "Designed from a blank page around your services, your customers and your area. Hosting, SSL and updates are included."
+            },
+            {
+                "title": "A team that knows you",
+                "text": "A project manager who plans your website and writes your pages, and a developer who builds it. You talk to the same people every time."
+            },
+            {
+                "title": "Every change after launch",
+                "text": "New prices, photos, sections and standard pages. Send a message and our team makes the change, usually within 24 to 48 working hours."
+            }
+        ],
+        "get_changes": [
+            "Text and prices",
+            "Photos and logos",
+            "New sections",
+            "New standard pages",
+            "Fixes and updates"
+        ],
+        "pm_title": "Your project manager",
+        "pm_text": "Plans your website, writes your page text from your brief and handles every request you send.",
+        "dev_title": "Your developer",
+        "dev_text": "Designs and builds your website, puts it live and makes your changes.",
+        "ratio_number": "60",
+        "ratio_text": "Each team looks after no more than 60 businesses, so your project manager knows yours by name.",
+        "clock_title": "From brief to live website",
+        "clock_accent": "in 48 hours.",
+        "clock_lead": "Your clock starts when your brief reaches us. Most clients fill it in with us on their first call.",
+        "clock_steps": [
+            {
+                "hour": "0",
+                "title": "Your brief arrives",
+                "text": "We fill in your brief together on the call, or you send it yourself. Your project manager checks it and hands it to your developer."
+            },
+            {
+                "hour": "24",
+                "title": "Your website is built",
+                "text": "Your developer designs and builds every page from scratch. Your project manager checks it against your brief and sends you a preview."
+            },
+            {
+                "hour": "48",
+                "title": "Your website is live",
+                "text": "We connect your domain, test every page on phones and computers, and put your website live."
+            }
+        ],
+        "chat_title": "After launch,",
+        "chat_accent": "you send a message.",
+        "chat_lead": "Pick a request and see how your project manager answers. Most changes cost nothing.",
+        "chat_note": "An example conversation",
+        "changes_items": [
+            {
+                "label": "Update my opening hours",
+                "ask": "Hi, we’re open until 7pm on Thursdays now. Can you update the website?",
+                "verdict": "Free",
+                "text": "Of course. Your developer will update every page that shows your hours, and I’ll send you the link when it’s live."
+            },
+            {
+                "label": "Swap the homepage photo",
+                "ask": "We had new photos taken. Can you use the one attached on the homepage?",
+                "verdict": "Free",
+                "text": "Lovely photo. We’ll resize it, place it and publish it. Send the others too and we’ll put them to use."
+            },
+            {
+                "label": "Change my prices",
+                "ask": "Our prices go up on the 1st. New list attached.",
+                "verdict": "Free",
+                "text": "Thanks. We’ll have the new prices ready and switch them over on the 1st."
+            },
+            {
+                "label": "Add a new service page",
+                "ask": "We’ve started offering deep cleans. Can we add a page for it?",
+                "verdict": "Free",
+                "text": "Yes. New standard pages are included. I’ll write the page from what you’ve told me and send it to you to check."
+            },
+            {
+                "label": "Add online booking",
+                "ask": "Could customers book appointments on the website?",
+                "verdict": "Quoted",
+                "text": "Booking systems are custom work, so I’ll send you a quote first. Nothing starts until you’ve agreed the price."
+            },
+            {
+                "label": "Redesign the whole website",
+                "ask": "We’re rebranding next year. Could you redesign everything?",
+                "verdict": "Quoted",
+                "text": "A full redesign is a new build. I’ll send you a quote before any work starts."
+            },
+            {
+                "label": "Add an online shop",
+                "ask": "Can we sell our products online?",
+                "verdict": "Not yet",
+                "text": "We build websites for service businesses, so online shops aren’t something we offer yet."
+            }
+        ],
+        "why_title": "Why 48 hours works,",
+        "why_accent": "and keeps working.",
+        "why_items": [
+            {
+                "title": "Two builds a day",
+                "text": "We take on two new websites a day. Yours has a developer’s full attention while it’s built."
+            },
+            {
+                "title": "Small teams, by design",
+                "text": "Each project manager and developer look after no more than 60 businesses, so nobody is a ticket number."
+            },
+            {
+                "title": "Designed from a blank page",
+                "text": "Your developer designs every page around your services and customers, starting from nothing."
+            },
+            {
+                "title": "Checked twice before launch",
+                "text": "Your project manager checks the build against your brief, and every page is tested on phones and computers before it goes live."
+            }
+        ],
+        "work_title": "Websites",
+        "work_accent": "we’ve launched.",
+        "case_points": [
+            "Seven pages, from services and pricing to a gallery and journal",
+            "A quote builder customers use to put their own service together",
+            "Prices and policies set out clearly, before anyone books"
+        ],
+        "price_title": "$150 to build it.",
+        "price_accent": "$50 a month after that.",
+        "price_lead": "Your $150 covers the design, the build and your first month. From your second month, it’s $50 a month, and you can cancel any time.",
+        "price_items": [
+            "Hosting and SSL certificate",
+            "Security and software updates",
+            "Changes to your text, photos and prices",
+            "New sections and new standard pages",
+            "A project manager who knows your business"
+        ],
+        "refund_text": "Not happy before your website goes live? We refund your $150 in full.",
+        "own_title": "The key is yours",
+        "own_accent": "whenever you want it.",
+        "own_lead": "Buy your website outright for $500 at any time, even in your first month.",
+        "own_items": [
+            "All your website files",
+            "Your domain, transferred to you",
+            "Help moving to your own hosting",
+            "One more month of support from our team"
+        ],
+        "own_note": "All rights to the website become yours. The FAST WEBS credit and link stay in your footer.",
+        "ind_title": "What would your",
+        "ind_accent": "website include?",
+        "ind_lead": "Pick the closest match to your business and see the pages we’d usually build. Your project manager tailors them on your call.",
+        "ind_items": [
+            {
+                "name": "Clinic or dental practice",
+                "pages": "Treatments, Meet the team, Prices, New patients, Book an appointment"
+            },
+            {
+                "name": "Law firm",
+                "pages": "Practice areas, Our lawyers, Fees, Case results, Free consultation"
+            },
+            {
+                "name": "Accountant",
+                "pages": "Services, Who we help, Fees, Resources, Book a call"
+            },
+            {
+                "name": "Consultant",
+                "pages": "Services, Approach, Case studies, About me, Book a call"
+            },
+            {
+                "name": "Salon or spa",
+                "pages": "Treatments, Price list, Gallery, Gift vouchers, Book online"
+            },
+            {
+                "name": "Personal trainer",
+                "pages": "Programmes, Results, Prices, About me, Free first session"
+            },
+            {
+                "name": "Builder or trade",
+                "pages": "Services, Projects, Areas we cover, Reviews, Get a quote"
+            },
+            {
+                "name": "Cleaning company",
+                "pages": "Services, Prices, Areas we cover, Reviews, Get a quote"
+            },
+            {
+                "name": "Removals and storage",
+                "pages": "Removals, Storage, Prices, Areas we cover, Get a quote"
+            },
+            {
+                "name": "Driving school",
+                "pages": "Lessons, Prices, Instructors, Pass stories, Book a lesson"
+            },
+            {
+                "name": "Care agency",
+                "pages": "Care services, Work with us, Our standards, Areas we cover, Contact us"
+            },
+            {
+                "name": "Restaurant or cafe",
+                "pages": "Menu, Private dining, Gallery, Find us, Reservations"
+            }
+        ],
+        "ind_note": "Online shops aren’t something we build yet.",
+        "services_title": "Our team does more",
+        "services_accent": "than websites.",
+        "services_lead": "SEO, social media and mobile apps, each quoted for what your business needs.",
+        "guarantee_title": "Not right before launch?",
+        "guarantee_accent": "Your $150 comes back.",
+        "guarantee_text": "If your website isn’t right before it goes live, we refund your $150 in full. Monthly fees from month two aren’t refundable.",
+        "guarantee_pay": "Pay by Visa, Mastercard or Apple Pay.",
+        "faq_title": "Questions,",
+        "faq_accent": "answered.",
+        "faq_lead": "Anything else, ask us on your call.",
+        "cta_title": "Book a call today.",
+        "cta_accent": "Be live by",
+        "cta_lead": "We fill in your brief together on the call. Your 48 hours start when it reaches us."
+    },
+    "work": {
+        "cta_title": "Your business could be next.",
+        "cta_accent": "Live in 48 hours.",
+        "cta_lead": "Book a call and we’ll start with your brief."
+    },
+    "services": {
+        "website_title": "Custom websites",
+        "website_accent": "at one clear price.",
+        "website_lead": "Our team designs, builds and looks after a website made for your business. Built in 24 hours, live in 48.",
+        "quoted_title": "Quoted for",
+        "quoted_accent": "your business.",
+        "quoted_lead": "These depend on your goals, so we quote them in writing before any work starts.",
+        "stores_title": "Looking for an online store?",
+        "stores_text": "We don’t build online stores yet. If you mainly sell products online, a store platform like Shopify is built for that.",
+        "faq_title": "Questions about",
+        "faq_accent": "our services.",
+        "faq_lead": "Can’t find yours? Book a call and ask us directly.",
+        "cta_title": "Tell us what you need.",
+        "cta_accent": "We’ll take it from there.",
+        "cta_lead": "Book a call for your website, or ask for a quote on anything else."
+    },
+    "pricing": {
+        "plan_title": "What you pay,",
+        "plan_accent": "and when.",
+        "pay_steps": [
+            {
+                "when": "Today",
+                "amount": "$150",
+                "text": "Design, build and your first month"
+            },
+            {
+                "when": "From month two",
+                "amount": "$50 a month",
+                "text": "Hosting, updates and your changes"
+            },
+            {
+                "when": "Whenever you like",
+                "amount": "$500 once",
+                "text": "Buy your website outright. Optional."
+            }
+        ],
+        "free_title": "Free with your plan",
+        "free_items": [
+            "Changes to your text",
+            "New photos and images",
+            "Price updates",
+            "New sections on your pages",
+            "New standard pages",
+            "Hosting and SSL certificate",
+            "Security and software updates"
+        ],
+        "quoted_title": "Quoted before we start",
+        "quoted_items": [
+            "A booking system",
+            "A full redesign",
+            "New features beyond a standard page"
+        ],
+        "quoted_text": "We send you a written quote first. Nothing is added to your bill without your yes.",
+        "refund_title": "Not happy before launch?",
+        "refund_accent": "Get your $150 back.",
+        "refund_lead": "If you’re not happy with your website before it goes live, we refund your development fee in full. Monthly payments of $50 aren’t refundable.",
+        "pay_title": "Pay the way you already do",
+        "pay_lead": "Visa and Mastercard debit or credit cards, or Apple Pay.",
+        "other_title": "Other services",
+        "other_lead": "SEO, social media management and mobile apps are quoted for your business.",
+        "faq_title": "Pricing",
+        "faq_accent": "questions.",
+        "faq_lead": "Can’t find yours? Book a call and ask us directly.",
+        "own_title": "Want to own it outright?",
+        "own_accent": "It’s $500, any time.",
+        "own_lead": "Buy your website whenever you like, even in your first month.",
+        "own_items": [
+            "All your website files",
+            "Your domain, transferred to you",
+            "Help moving to your own hosting",
+            "One more month of support from our team"
+        ],
+        "own_note": "All rights to the website become yours. The FAST WEBS credit and link stay in your footer.",
+        "cta_title": "Ready when you are.",
+        "cta_accent": "$150 starts your build.",
+        "cta_lead": "Book a call. We’ll fill in your brief together and start your 48-hour clock."
+    },
+    "how-it-works": {
+        "steps_title": "Hour by hour",
+        "steps": [
+            {
+                "time": "Before the clock",
+                "title": "Book a call",
+                "text": "Tell us about your business, your customers and what your website needs to do."
+            },
+            {
+                "time": "Hour 0",
+                "title": "Your brief reaches us",
+                "text": "We fill in your brief together on the call, or you send it yourself from our brief page. Your 48-hour clock starts."
+            },
+            {
+                "time": "Hours 0 to 24",
+                "title": "We build it",
+                "text": "Your developer designs and builds every page from scratch. Your project manager writes your page text and checks the build against your brief."
+            },
+            {
+                "time": "Hours 24 to 48",
+                "title": "We put it live",
+                "text": "You see a preview and tell us what to change. We connect your domain, test every page on phones and computers, and put it live."
+            },
+            {
+                "time": "Every month after",
+                "title": "We look after it",
+                "text": "Hosting, updates and your changes. Message your project manager whenever you need something."
+            }
+        ],
+        "need_title": "What we need",
+        "need_accent": "from you.",
+        "need_lead": "Nothing you don’t already have.",
+        "need_items": [
+            "Your business name, and your logo if you have one",
+            "Photos of your work, your team or your premises",
+            "Your services and prices",
+            "Your domain login, or we can register one for you"
+        ],
+        "need_note": "No text? Your project manager writes it from your brief.",
+        "after_title": "After launch,",
+        "after_accent": "our team stays.",
+        "after_lead": "Your monthly plan pays for people who keep your website working and up to date.",
+        "after_items": [
+            {
+                "title": "Your changes",
+                "text": "Text, photos, prices, sections and new standard pages, usually done within 24 to 48 working hours."
+            },
+            {
+                "title": "Hosting",
+                "text": "Your website runs on our hosting, with an SSL certificate."
+            },
+            {
+                "title": "Updates",
+                "text": "We keep your website’s software and security up to date."
+            }
+        ],
+        "capacity_title": "Two new builds a day.",
+        "capacity_text": "We start no more than two new websites a day, so every build gets our team’s full attention. If both places are taken, we tell you your start time before your clock starts.",
+        "faq_title": "How it works,",
+        "faq_accent": "answered.",
+        "faq_lead": "Can’t find yours? Book a call and ask us directly.",
+        "cta_title": "Your 48 hours start",
+        "cta_accent": "with one call.",
+        "cta_lead": "Book a call and we’ll fill in your brief together."
+    },
+    "compare": {
+        "table_title": "Side by side",
+        "table_lead": "How the work gets done with a website builder, and with FAST WEBS.",
+        "rows": [
+            {
+                "topic": "Who designs your website",
+                "builder": "You, starting from a template",
+                "us": "Your developer, from scratch"
+            },
+            {
+                "topic": "Who writes the text",
+                "builder": "You",
+                "us": "Your project manager, from your brief"
+            },
+            {
+                "topic": "Who makes changes",
+                "builder": "You",
+                "us": "Our team, when you message them"
+            },
+            {
+                "topic": "Who you talk to",
+                "builder": "A support team for the software",
+                "us": "Your own project manager"
+            },
+            {
+                "topic": "Time to a finished website",
+                "builder": "As long as it takes you",
+                "us": "48 hours from your brief"
+            },
+            {
+                "topic": "Getting started",
+                "builder": "Sign up and start building",
+                "us": "$150, refundable before launch"
+            },
+            {
+                "topic": "Your monthly fee pays for",
+                "builder": "Software and hosting",
+                "us": "Hosting, updates and our team"
+            },
+            {
+                "topic": "Online stores",
+                "builder": "Yes, on store platforms",
+                "us": "Not yet. Service businesses only"
+            }
+        ],
+        "fit_title": "Which one",
+        "fit_accent": "fits you?",
+        "builder_fit_title": "A builder fits if",
+        "builder_fit": [
+            "You enjoy designing and writing your own pages",
+            "You have time to make your own changes",
+            "You mainly sell products online"
+        ],
+        "us_fit_title": "FAST WEBS fits if",
+        "us_fit": [
+            "You run a service business",
+            "You’d rather hand the work to a team",
+            "You want to be live this week"
+        ],
+        "faq_title": "Comparing",
+        "faq_accent": "your options.",
+        "faq_lead": "Can’t find yours? Book a call and ask us directly.",
+        "cta_title": "Hand the work",
+        "cta_accent": "to your own team.",
+        "cta_lead": "Book a call and we’ll show you how it works for your business."
+    },
+    "about": {
+        "story_title": "Small businesses don’t need",
+        "story_accent": "more software.",
+        "story_text": "They need a website that works, and someone to look after it. Website builders hand owners a toolbox and leave them to it. Agencies do the work, but projects can take weeks. FAST WEBS sits in between: a team you can message, at a fixed monthly price.",
+        "model_title": "How our teams work",
+        "model_lead": "Every client gets a team of two.",
+        "model_items": [
+            {
+                "title": "A project manager",
+                "text": "Your one point of contact. Plans your website, writes your page text and handles every request."
+            },
+            {
+                "title": "A developer",
+                "text": "Designs, builds and launches your website, then makes your changes."
+            },
+            {
+                "title": "No more than 60 businesses a team",
+                "text": "Small enough that our team knows your business, not just your ticket number."
+            }
+        ],
+        "promise_title": "What we",
+        "promise_accent": "promise.",
+        "promises": [
+            {
+                "title": "Live in 48 hours",
+                "text": "From the moment your brief reaches us."
+            },
+            {
+                "title": "Two prices, no surprises",
+                "text": "$150 to start and $50 a month. Bigger work is quoted first."
+            },
+            {
+                "title": "Your money back before launch",
+                "text": "Not happy before your website goes live? We refund your $150 in full."
+            },
+            {
+                "title": "Yours whenever you want it",
+                "text": "Buy your website outright for $500, any time."
+            }
+        ],
+        "cta_title": "Meet your",
+        "cta_accent": "future team.",
+        "cta_lead": "Book a call. We’ll fill in your brief together and start your 48-hour clock."
+    },
+    "start": {
+        "brief_title": "Website brief questionnaire",
+        "next_title": "What happens next"
+    },
+    "contact": {
+        "form_title": "Send us a message",
+        "form_lead": "We’ll reply by email. Leave your number if you’d like a call back.",
+        "next_title": "What happens next",
+        "next_steps": [
+            "We reply to arrange your call",
+            "On the call, we fill in your brief together",
+            "Your 48-hour clock starts"
+        ],
+        "faq_title": "Before you",
+        "faq_accent": "get in touch.",
+        "faq_lead": null
+    }
+}
