@@ -2,14 +2,6 @@
 
 The FAST WEBS website with a content management system. The public site is Laravel 12 with Blade templates; the admin is a Filament 4 panel; the database is MySQL.
 
-## Admin
-
-- Address: `/admin` (locally http://127.0.0.1:8000/admin)
-- Email: `admin@mail.com`
-- Password: `123456789`
-- Username: `admin`
-
-**Change this password before the site goes live** (top right menu > Profile). It is short and listed here.
 
 ### What you can edit
 
