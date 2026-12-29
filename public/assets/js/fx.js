@@ -85,7 +85,8 @@
   /* Smooth scroll ----------------------------------------------------------- */
 
   function initLenis() {
-    if (reduce || typeof window.Lenis === 'undefined') return;
+    // Phones scroll natively: Lenis only smooths mouse wheels and costs a frame loop on touch screens.
+    if (reduce || !fine || typeof window.Lenis === 'undefined') return;
     lenis = new window.Lenis({ lerp: 0.11, wheelMultiplier: 1, smoothWheel: true });
     lenis.on('scroll', ScrollTrigger.update);
     gsap.ticker.add(function (time) { lenis.raf(time * 1000); });
@@ -190,7 +191,7 @@
     function tick() {
       var now = new Date();
       var ms = now.getMilliseconds();
-      var s = now.getSeconds() + (reduce ? 0 : ms / 1000);
+      var s = now.getSeconds() + (reduce || !fine ? 0 : ms / 1000);
       var m = now.getMinutes() + s / 60;
       var h = (now.getHours() % 12) + m / 60;
       watches.forEach(function (w) {
@@ -211,7 +212,8 @@
       watches.forEach(function (w) { io.observe(w.el); });
     }
 
-    if (reduce) { setInterval(tick, 1000); return; }
+    // Touch screens and reduced motion: the second hand ticks once a second, like a quartz watch.
+    if (reduce || !fine) { setInterval(tick, 1000); return; }
     if (hasGsap) gsap.ticker.add(tick); else setInterval(tick, 1000);
   }
 
@@ -225,11 +227,22 @@
       d: 360, duration: 2.4, delay: 0.5, ease: 'power3.inOut',
       onUpdate: function () { setRot(parts.counter, spin.d); setRot(parts.marker, spin.d); }
     });
+    var hero = one('[data-hero]');
+    var mobileWatch = window.matchMedia('(max-width: 1100px)');
+    if (hero) {
+      gsap.to(watch, {
+        yPercent: mobileWatch.matches ? -7 : -12,
+        scale: mobileWatch.matches ? 0.97 : 0.94,
+        ease: 'none',
+        scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: 0.8 }
+      });
+    }
     var body = one('[data-tilt]', watch);
-    if (!fine || !body) return;
+    var hoverWatch = window.matchMedia('(min-width: 1101px) and (hover: hover) and (pointer: fine)');
+    if (!hoverWatch.matches || !body) return;
     var rx = gsap.quickTo(body, 'rotationX', { duration: 0.9, ease: 'power3.out' });
     var ry = gsap.quickTo(body, 'rotationY', { duration: 0.9, ease: 'power3.out' });
-    var hero = one('[data-hero]');
+    if (!hero) return;
     hero.addEventListener('pointermove', function (e) {
       var r = watch.getBoundingClientRect();
       var dx = (e.clientX - (r.left + r.width / 2)) / window.innerWidth;
@@ -238,8 +251,6 @@
       rx(-dy * 18);
     });
     hero.addEventListener('pointerleave', function () { rx(0); ry(0); });
-    // The watch eases up and away as the hero scrolls off.
-    gsap.to(watch, { yPercent: -12, scale: 0.94, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
   }
 
 
@@ -309,8 +320,9 @@
       });
       // Unlit words keep 3:1 contrast: ink lines start at 0.5, the blue lines at 0.75.
       gsap.fromTo(all('.w', el), { opacity: function (i, w) { return w.parentNode.matches(':nth-child(n+3)') ? 0.75 : 0.5; } }, {
-        opacity: 1, ease: 'none', stagger: 0.12,
-        scrollTrigger: { trigger: el, start: 'top 78%', end: 'bottom 48%', scrub: true }
+        opacity: 1, ease: 'none', stagger: fine ? 0.12 : 0.05, duration: fine ? 0.5 : 0.35,
+        // Touch screens: the words light up once in sequence instead of following each scroll frame.
+        scrollTrigger: fine ? { trigger: el, start: 'top 78%', end: 'bottom 48%', scrub: true } : { trigger: el, start: 'top 70%', once: true }
       });
     });
   }
@@ -414,7 +426,8 @@
         build({ trigger: section, start: 'top top', end: '+=2600', pin: one('.movement__pin', section), scrub: 0.8, invalidateOnRefresh: true });
       },
       '(max-width: 1100px)': function () {
-        build({ trigger: one('.movement__stage', section), start: 'top 85%', end: 'bottom 30%', scrub: 0.6 });
+        // Phones: the 48 hours play once as the stage comes into view, so scrolling stays light.
+        build({ trigger: one('.movement__stage', section), start: 'top 70%', once: true }).duration(2.8);
       }
     });
     show(0);
@@ -621,9 +634,9 @@
   /* Smaller pieces: page-top watch, closing mark, journey rail ----------- */
 
   function initDrift() {
-    var art = one('[data-phero-art] .watch__svg');
+    var art = fine && one('[data-phero-art] .watch__svg');
     if (art) gsap.to(art, { rotation: 40, ease: 'none', scrollTrigger: { trigger: '.phero', start: 'top top', end: 'bottom top', scrub: true } });
-    all('.cta__dial svg').forEach(function (svg) {
+    if (fine) all('.cta__dial svg').forEach(function (svg) {
       gsap.fromTo(svg, { rotation: -30 }, { rotation: 30, ease: 'none', scrollTrigger: { trigger: svg.closest('.cta'), start: 'top bottom', end: 'bottom top', scrub: true } });
     });
     all('[data-journey]').forEach(function (list) {
@@ -635,11 +648,24 @@
   }
 
 
+  /* Looping decorations pause off screen ---------------------------------- */
+
+  function initOnscreen() {
+    var els = all('.refund__seal');
+    if (!('IntersectionObserver' in window)) { els.forEach(function (el) { el.classList.add('is-onscreen'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { e.target.classList.toggle('is-onscreen', e.isIntersecting); });
+    });
+    els.forEach(function (el) { io.observe(el); });
+  }
+
+
   /* Start ------------------------------------------------------------------- */
 
   $(function () {
     // These work with or without GSAP.
     initLiveWatches();
+    initOnscreen();
     initPrice();
     initTrade();
 

@@ -1,57 +1,167 @@
 [
-  {
-    "name": "Dorset Wellness Group",
-    "industry": "Healthcare staffing",
-    "location": "Bournemouth, UK",
-    "summary": "Healthcare assistant recruitment for care homes, nursing homes and hospitals across Dorset, plus post-operative care at home.",
-    "image": "assets/images/work/dorset-wellness-1600.webp",
-    "image_phone": "assets/images/work/dorset-wellness-phone.webp",
-    "url": null,
-    "is_active": true,
-    "sort_order": 1
-  },
-  {
-    "name": "Right Gear Driving School",
-    "industry": "Driving school",
-    "location": "Uttoxeter, UK",
-    "summary": "Driving lessons with a DVSA-approved instructor, with clear lesson prices and an easy way to get in touch.",
-    "image": "assets/images/work/right-gear-1600.webp",
-    "image_phone": "assets/images/work/right-gear-phone.webp",
-    "url": null,
-    "is_active": true,
-    "sort_order": 2
-  },
-  {
-    "name": "Russell Lewis Property Consultants",
-    "industry": "Commercial property",
-    "location": "United Kingdom",
-    "summary": "Commercial property consultants practicing since 1978, with their listings, recent deals and services in one place.",
-    "image": "assets/images/work/russell-lewis-1600.webp",
-    "image_phone": "assets/images/work/russell-lewis-phone.webp",
-    "url": null,
-    "is_active": true,
-    "sort_order": 3
-  },
-  {
-    "name": "MoveAssist",
-    "industry": "Moving and storage",
-    "location": "Bath, UK",
-    "summary": "Managed collection, storage, delivery and shipping, explained clearly for families, students and businesses.",
-    "image": "assets/images/work/moveassist-1600.webp",
-    "image_phone": "assets/images/work/moveassist-phone.webp",
-    "url": null,
-    "is_active": true,
-    "sort_order": 4
-  },
-  {
-    "name": "Stonemere Life Management",
-    "industry": "Life management",
-    "location": "Bath, UK",
-    "summary": "One named contact who coordinates the practical side of a client’s life, working with care providers, solicitors and health teams.",
-    "image": "assets/images/work/stonemere-1600.webp",
-    "image_phone": "assets/images/work/stonemere-phone.webp",
-    "url": null,
-    "is_active": true,
-    "sort_order": 5
-  }
+    {
+        "name": "Dorset Wellness Group",
+        "industry": "Healthcare staffing",
+        "location": null,
+        "summary": "Healthcare assistant recruitment for care homes, nursing homes and hospitals across Dorset, plus post-operative care at home.",
+        "image": "assets/images/work/dorset-wellness-1600.webp",
+        "image_phone": "assets/images/work/dorset-wellness-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 1
+    },
+    {
+        "name": "Right Gear Driving School",
+        "industry": "Driving school",
+        "location": null,
+        "summary": "Driving lessons with a DVSA-approved instructor, with clear lesson prices and an easy way to get in touch.",
+        "image": "assets/images/work/right-gear-1600.webp",
+        "image_phone": "assets/images/work/right-gear-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 2
+    },
+    {
+        "name": "Russell Lewis Property Consultants",
+        "industry": "Commercial property",
+        "location": null,
+        "summary": "Commercial property consultants practicing since 1978, with their listings, recent deals and services in one place.",
+        "image": "assets/images/work/russell-lewis-1600.webp",
+        "image_phone": "assets/images/work/russell-lewis-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 3
+    },
+    {
+        "name": "MoveAssist",
+        "industry": "Moving and storage",
+        "location": null,
+        "summary": "Managed collection, storage, delivery and shipping, explained clearly for families, students and businesses.",
+        "image": "assets/images/work/moveassist-1600.webp",
+        "image_phone": "assets/images/work/moveassist-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 4
+    },
+    {
+        "name": "Stonemere Life Management",
+        "industry": "Life management",
+        "location": null,
+        "summary": "One named contact who coordinates the practical side of a client’s life, working with care providers, solicitors and health teams.",
+        "image": "assets/images/work/stonemere-1600.webp",
+        "image_phone": "assets/images/work/stonemere-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 5
+    },
+    {
+        "name": "ADI Security Installations",
+        "industry": "Security installation",
+        "location": null,
+        "summary": "CCTV, alarms and security systems fitted across Birmingham and the West Midlands, with free site surveys and quick quotes.",
+        "image": "assets/images/work/adi-security-1600.webp",
+        "image_phone": "assets/images/work/adi-security-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 6
+    },
+    {
+        "name": "Boutique Tours of North Wales",
+        "industry": "Private tours",
+        "location": null,
+        "summary": "Private driver guided tours of Eryri (Snowdonia), Anglesey and North Wales, custom planned and door to door since 2009.",
+        "image": "assets/images/work/boutique-tours-1600.webp",
+        "image_phone": "assets/images/work/boutique-tours-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 7
+    },
+    {
+        "name": "Auto Pass Derby",
+        "industry": "Driving school",
+        "location": null,
+        "summary": "Automatic driving lessons with Carl, with clear prices and a first lesson booked in one WhatsApp message.",
+        "image": "assets/images/work/auto-pass-derby-1600.webp",
+        "image_phone": "assets/images/work/auto-pass-derby-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 8
+    },
+    {
+        "name": "Windle Business Consulting",
+        "industry": "Business coaching",
+        "location": null,
+        "summary": "Business thinking, coaching and mentoring for entrepreneurs from Paul Harrison, with an easy way to arrange a first conversation.",
+        "image": "assets/images/work/windle-1600.webp",
+        "image_phone": "assets/images/work/windle-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 9
+    },
+    {
+        "name": "Central Scotland Bathroom Consultancy",
+        "industry": "Bathroom fitting",
+        "location": null,
+        "summary": "Wet wall and tiled bathroom refits, with daily updates from Robert and payment for the fitting once the customer is happy.",
+        "image": "assets/images/work/central-scotland-bathrooms-1600.webp",
+        "image_phone": "assets/images/work/central-scotland-bathrooms-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 10
+    },
+    {
+        "name": "I Wanna Speak",
+        "industry": "Listening service",
+        "location": null,
+        "summary": "An anonymous, nonprofit listening service where people talk one to one with a trained listener under a made-up name.",
+        "image": "assets/images/work/iwannaspeak-1600.webp",
+        "image_phone": "assets/images/work/iwannaspeak-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 11
+    },
+    {
+        "name": "Sharv G",
+        "industry": "Music composer",
+        "location": null,
+        "summary": "The home of a composer and producer of electronic pop, with his singles, store, events and a way to join the list.",
+        "image": "assets/images/work/sharv-g-1600.webp",
+        "image_phone": "assets/images/work/sharv-g-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 12
+    },
+    {
+        "name": "HEXAGON",
+        "industry": "Car care",
+        "location": null,
+        "summary": "A daily car care subscription, explained with prices, the service and a free trial booking.",
+        "image": "assets/images/work/hexagon-1600.webp",
+        "image_phone": "assets/images/work/hexagon-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 13
+    },
+    {
+        "name": "VORTEX",
+        "industry": "Startup backing",
+        "location": null,
+        "summary": "Early capital, technology guidance, branding and launch support for idea and pre-seed founders, with a pitch form.",
+        "image": "assets/images/work/vortex-1600.webp",
+        "image_phone": "assets/images/work/vortex-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 14
+    },
+    {
+        "name": "HEXAGON app",
+        "industry": "Customer app",
+        "location": null,
+        "summary": "A customer and staff app showing each day's clean, before and after photos, the schedule and invoices.",
+        "image": "assets/images/work/hexagon-app-1600.webp",
+        "image_phone": "assets/images/work/hexagon-app-phone.webp",
+        "url": null,
+        "is_active": true,
+        "sort_order": 15
+    }
 ]
