@@ -227,11 +227,22 @@
       d: 360, duration: 2.4, delay: 0.5, ease: 'power3.inOut',
       onUpdate: function () { setRot(parts.counter, spin.d); setRot(parts.marker, spin.d); }
     });
+    var hero = one('[data-hero]');
+    var mobileWatch = window.matchMedia('(max-width: 1100px)');
+    if (hero) {
+      gsap.to(watch, {
+        yPercent: mobileWatch.matches ? -7 : -12,
+        scale: mobileWatch.matches ? 0.97 : 0.94,
+        ease: 'none',
+        scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: 0.8 }
+      });
+    }
     var body = one('[data-tilt]', watch);
-    if (!fine || !body) return;
+    var hoverWatch = window.matchMedia('(min-width: 1101px) and (hover: hover) and (pointer: fine)');
+    if (!hoverWatch.matches || !body) return;
     var rx = gsap.quickTo(body, 'rotationX', { duration: 0.9, ease: 'power3.out' });
     var ry = gsap.quickTo(body, 'rotationY', { duration: 0.9, ease: 'power3.out' });
-    var hero = one('[data-hero]');
+    if (!hero) return;
     hero.addEventListener('pointermove', function (e) {
       var r = watch.getBoundingClientRect();
       var dx = (e.clientX - (r.left + r.width / 2)) / window.innerWidth;
@@ -240,8 +251,6 @@
       rx(-dy * 18);
     });
     hero.addEventListener('pointerleave', function () { rx(0); ry(0); });
-    // The watch eases up and away as the hero scrolls off.
-    gsap.to(watch, { yPercent: -12, scale: 0.94, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
   }
 
 
