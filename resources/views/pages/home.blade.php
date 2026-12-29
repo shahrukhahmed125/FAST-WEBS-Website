@@ -52,7 +52,6 @@
           <a href="{{ route('work') }}#{{ \Illuminate\Support\Str::slug($project->name) }}" data-preview="{{ $thumb($project) }}">
             <span class="launched__name">{{ $project->name }}</span>
             <span class="launched__meta">{{ $project->industry }}</span>
-            <span class="launched__place">{{ $project->location }}</span>
             <svg class="ic launched__go" aria-hidden="true"><use href="#i-arrow-r"/></svg>
           </a>
         </li>
