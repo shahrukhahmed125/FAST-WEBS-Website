@@ -89,6 +89,7 @@
           <h2 class="h3">Other ways to reach us</h2>
           <ul class="clinks">
             <li><a href="mailto:{{ $settings->email }}"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span>{{ $settings->email }}</span></a></li>
+            <li><div class="clinks__address"><svg class="ic" aria-hidden="true"><use href="#i-location"/></svg><span>Falcon AFOHS, New Malir, Karachi, 75070</span></div></li>
             @if ($settings->telUrl())
             <li><a href="{{ $settings->telUrl() }}"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span>{{ $settings->phone }}</span></a></li>
             @endif

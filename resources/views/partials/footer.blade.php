@@ -37,6 +37,7 @@
           <li><a href="{{ $settings->whatsappUrl() }}" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp us</span></a></li>
           @endif
           <li><a href="{{ route('contact') }}#contact-form" data-inquiry="general"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>Send us a message</span></a></li>
+          <li><span class="footer__address"><svg class="ic" aria-hidden="true"><use href="#i-location"/></svg><span>Falcon AFOHS, New Malir, Karachi, 75070</span></span></li>
         </ul>
       </div>
     </nav>
